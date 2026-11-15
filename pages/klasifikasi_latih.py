@@ -140,8 +140,8 @@ def _evaluasi(calon: dict) -> None:
         layout.section("Data latih dan uji")
         layout.facts([
             ("Tanggal citra", f"{ev['jumlah_tanggal']} tanggal"),
-            ("Sampel latih", f"{fmt.angka(ev['n_latih'], 0)} piksel · {ev['blok_latih']} blok"),
-            ("Sampel uji", f"{fmt.angka(ev['n_uji'], 0)} piksel · {ev['blok_uji']} blok"),
+            ("Sampel latih", f"{fmt.angka(ev['n_latih'], 0)} piksel"),
+            ("Sampel uji", f"{fmt.angka(ev['n_uji'], 0)} piksel"),
             ("Label terbangun (acuan NDBI)", fmt.persen(ev["persen_terbangun_acuan"])),
             ("Waktu latih", f"{fmt.angka(ev['waktu_latih_detik'], 1)} detik"),
         ])
